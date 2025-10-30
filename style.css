@@ -1,0 +1,184 @@
+@import url('https://fonts.googleapis.com/css2?family=Aeroport&display=swap');
+
+
+.main-wrapper {
+    display: flex;
+    flex-direction: column;
+
+    padding: 0px 70px 0px 70px;
+
+}
+
+.header {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    height: 47px;
+    align-items: center;
+
+    margin-bottom: 75px;
+}
+
+.nav {
+    display: flex;
+    flex-direction: row;
+    gap: 48px;
+}
+
+.nav-text {
+    font-family: 'Aeroport', sans-serif;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 24px;
+    line-height: 122%;
+    letter-spacing: -6%;
+    text-transform: uppercase;
+    color: #0095FF;
+}
+
+.img-title {
+    margin-bottom: 66px;
+}
+
+.img-main-aaa {
+    margin: 0px -78px 0px -78px;
+    margin-bottom: 64px;
+}
+
+.img-aaa {
+    margin: 0px -78px 0px -78px;
+}
+
+.img-footer {
+    margin: 0px -78px 0px -78px;
+}
+
+
+.img-author {
+    margin-bottom: 114px;
+}
+
+
+.timeline {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin-bottom: 17px;
+}
+
+.text-point {
+    font-family: 'Aeroport', sans-serif;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 40px;
+    line-height: 122%;
+    letter-spacing: -6%;
+    text-transform: uppercase;
+    color: #0095FF;
+}
+
+.text-timeline {
+    font-family: 'Aeroport', sans-serif;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 40px;
+    line-height: 122%;
+    letter-spacing: -6%;
+    text-transform: capitalize;
+    color: #0095FF;
+}
+
+.img-timeline {
+    margin-bottom: 88px;
+}
+
+
+.gate-wrapper {
+    display: flex;
+    flex-direction: row;
+    gap: 46px;
+
+    margin-bottom: 160px;
+}
+
+.gate-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.img-gate-direction {
+    margin-bottom: 42px;
+}
+
+.gate-info-text {
+    font-family: 'Aeroport', sans-serif;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 28px;
+    line-height: 129%;
+    letter-spacing: -6%;
+    text-transform: capitalize;
+    color: #0095FF;
+}
+
+
+.special-wrapper {
+    display: flex;
+    flex-direction: row;
+    gap: 98px;
+
+
+}
+
+.mb33 {
+    margin-bottom: 33px;
+}
+
+.mb27 {
+    margin-bottom: 27px;
+}
+
+.text-special {
+    font-family: 'Aeroport', sans-serif;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 28px;
+    line-height: 124%;
+    letter-spacing: -6%;
+    text-transform: capitalize;
+    color: #0095FF;
+}
+
+
+.tickets-wrapper {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+
+    margin-bottom: 90px;
+}
+
+
+.two-tickets-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 55px;
+}
+
+.one-ticket-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 120px;
+}
+
+.two-tickets {
+    display: flex;
+    flex-direction: row;
+    gap: 57px;
+}
+
+.img-glif {
+    margin-bottom: 98px;
+}
+
